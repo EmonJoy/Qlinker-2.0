@@ -61,7 +61,7 @@ def urlShort(request):
     return render(request, "urlShort.html", context)
 
 
-def word_to_paf(request):
+def word_to_pdf(request):
     pass
 
 
